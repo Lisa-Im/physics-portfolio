@@ -1,1 +1,0 @@
-`griffiths.md` `sakurai.md` 
