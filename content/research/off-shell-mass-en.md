@@ -1,5 +1,5 @@
 ---
-title: Gauge-Invariant Off-Shell Mass
+title: "Gauge-Invariant Off-Shell Mass (English)"
 tags: [research, gauge-invariance, pinch-technique]
 publish: true
 ---
