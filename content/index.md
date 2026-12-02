@@ -12,6 +12,7 @@ An archive of my work in theoretical particle physics: research, study notes, ca
 - [[notes/index|Notes]] — QFT, 입자물리, 기초 과목 정리 노트
 - [[code/index|Code]] — 계산 자동화와 시각화
 - [[reading/index|Reading Log]] — 논문 리뷰 (요약, 검증, 질문)
+- [[talks/index|Talks]] — 발표 목록
 
 ## About
 - Name: Hyeseon (Lisa) Im

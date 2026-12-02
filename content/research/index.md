@@ -14,4 +14,4 @@ publish: true
 [[higgs-mass-ko|한국어]] · [[higgs-mass-en|English]]
 
 ### Supersymmetry and string theory
-준비 중
+[[susy-string-ko|한국어]] · [[susy-string-en|English]]
