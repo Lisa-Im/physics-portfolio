@@ -94,6 +94,8 @@ plugins:
     enabled: true
     options:
       renderEngine: katex
+      customMacros:
+        "\\slashed": "\\mathrlap{\\,/}{#1}"
     order: 80
   - source: "@quartz-community/citations"
     enabled: false
